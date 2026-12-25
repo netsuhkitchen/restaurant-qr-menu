@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netsuh Kitchen Restaurant – Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5f7;--surface:#fff;--ink:#1b1c1f;--mute:#62666d;--gold:#7a5400;--goldbg:#f6e3b0;--line:#dcdee3;--navbg:#f4f5f7;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141517;--surface:#1d1f22;--ink:#ecebe7;--mute:#a0a4ab;--gold:#e8b631;--goldbg:#3a2f12;--line:#33363b;--navbg:#141517;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141517;--surface:#1d1f22;--ink:#ecebe7;--mute:#a0a4ab;--gold:#e8b631;--goldbg:#3a2f12;--line:#33363b;--navbg:#141517;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;padding-bottom:90px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:10}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;margin:0;line-height:1.05}
+.hero{max-width:1100px;margin:0 auto;padding:16px 20px 0}.banner{--gold:#e8b631;--mute:#b5b8be;--goldbg:#3a2f12;--bg:#141517;background:linear-gradient(135deg,#2a200a,#141517 65%);color:#ecebe7;border-radius:20px;padding:26px 22px;border:1px solid #3a2f12}.cta{display:inline-block;margin:16px 10px 0 0;padding:12px 24px;border-radius:99px;background:var(--gold);color:#141517;font-weight:700;text-decoration:none}
+.brand{display:flex;align-items:center;gap:16px}.mark{flex:none;width:84px;display:flex;flex-direction:column;align-items:center;gap:8px}.mark img{width:84px;height:auto}.word{display:block;font:700 15px/1 "DM Sans",sans-serif;letter-spacing:.6px;color:#ecebe7;text-align:center}.tag{margin:4px 0 0;color:var(--gold);font-weight:700}.call{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.call a{padding:8px 14px;border:1.5px solid var(--gold);border-radius:99px;color:var(--gold);text-decoration:none;font-weight:700;font-size:14px}
+.hero h1{font-size:clamp(34px,8vw,60px);font-weight:700;letter-spacing:.5px}
+.hero p{margin:8px 0 0;color:var(--mute);max-width:46ch}
+.hero .price-note{display:inline-block;margin-top:14px;padding:4px 12px;border-radius:99px;background:var(--goldbg);color:var(--gold);font-weight:700;font-size:14px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navbg);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1100px;margin:0 auto;padding:10px 20px 0}
+.search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:82px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 10px;border-radius:14px;font:inherit;font-size:12.5px;cursor:pointer;white-space:nowrap}.chip i{font-style:normal;font-size:24px;line-height:1.2}
+.chip[aria-current="true"]{background:var(--gold);border-color:var(--gold);color:var(--bg);font-weight:700}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding-top:30px}
+.grp{font-family:"Barlow Condensed",sans-serif;font-size:15px;color:var(--mute);margin:34px 0 -8px;font-weight:600}
+section h2{font-size:34px;font-weight:700;display:flex;align-items:center;gap:10px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+section h2 span{font-size:28px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.nm{flex:1;min-width:0;font-weight:500}
+.pr{font-weight:700;color:var(--gold);white-space:nowrap}
+.pr small{font-weight:400;color:var(--mute);font-size:12px}
+.add{flex:none;width:42px;height:42px;padding:0;border-radius:50%;border:0;background:var(--gold);color:var(--bg);font:700 26px/1 "DM Sans",sans-serif;cursor:pointer;display:grid;place-items:center}section ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding-top:16px}section li{flex-direction:column;align-items:stretch;gap:8px;padding:0 0 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block}section li.hi{position:relative;min-height:250px;justify-content:flex-end;gap:10px;padding:0 0 14px;border-color:#3a2f12;color:#fff;isolation:isolate;transition:transform .25s,box-shadow .25s}section li.hi:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.35)}section li.hi .ph{position:absolute;inset:0;height:100%;z-index:-2;overflow:hidden}section li.hi .ph img{transition:transform .5s}section li.hi:hover .ph img{transform:scale(1.07)}section li.hi::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(12,10,6,.95) 6%,rgba(12,10,6,.55) 40%,rgba(12,10,6,0) 70%)}section li.hi .nm{background:transparent;color:#fff;font-size:20px;padding:0 14px;text-shadow:0 1px 8px rgba(0,0,0,.6)}section li.hi .pr{background:#e8b631;color:#141517}section li.hi .qty b{color:#fff}section li.hi .qty button{background:rgba(20,21,23,.6);color:#e8b631;border-color:#e8b631}@media (prefers-reduced-motion:reduce){section li.hi,section li.hi .ph img{transition:none}}.ph{height:92px;display:grid;place-items:center;font-size:48px;background:var(--goldbg)}section .nm{padding:9px 14px;flex:none;line-height:1.25;font-size:17px;font-weight:700;color:var(--ink);background:var(--goldbg)}section .pr{font-size:20px;line-height:1.1;background:var(--gold);color:var(--bg);padding:6px 14px;border-radius:99px}section .pr small{font-size:13px;font-weight:700;color:inherit;opacity:.85}.bt{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:0 14px;margin-top:auto}
+.add:active{background:var(--gold);color:var(--bg)}
+.qty{display:flex;align-items:center;gap:8px;flex:none}
+.qty button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;color:var(--gold);font-size:20px;cursor:pointer;line-height:1}
+.qty b{min-width:18px;text-align:center}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+footer{max-width:1100px;margin:40px auto 0;padding:0 20px;color:var(--mute);font-size:14px}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));pointer-events:none}
+.tray button.go{pointer-events:auto;display:flex;justify-content:space-between;align-items:center;width:100%;max-width:728px;margin:0 auto;padding:14px 20px;border:0;border-radius:14px;background:var(--gold);color:var(--bg);font:700 16px "DM Sans",sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.sheet{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{background:var(--bg);width:100%;max-width:760px;max-height:85%;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+.panel h2{font-size:30px;margin-bottom:6px}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:700;padding:16px 0 6px}
+.tot span:last-child{color:var(--gold)}
+.hint{color:var(--mute);font-size:14px;margin:0 0 14px}
+.row2{display:flex;gap:10px;margin-top:12px}
+.row2 button{flex:1;padding:12px;border-radius:10px;font:700 15px "DM Sans",sans-serif;cursor:pointer;border:1.5px solid var(--gold);background:transparent;color:var(--gold)}
+.row2 button.fill{background:var(--gold);color:var(--bg)}
+@media (prefers-reduced-motion:no-preference){.sheet.open .panel{animation:up .22s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.5}}}
+html{-webkit-text-size-adjust:100%}button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media (min-width:1025px){section ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:600px) and (max-width:1024px){section ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.ph{height:120px}section .nm{font-size:18px}.chip{min-width:96px;font-size:13.5px;padding:10px 12px}.chip i{font-size:28px}.hero h1{font-size:50px}.mark,.mark img{width:100px}.word{font-size:18px}section li.hi{min-height:280px}.add{width:46px;height:46px}.qty button{width:44px;height:44px}.sheet{align-items:center}.panel{max-width:640px;border-radius:20px;max-height:80%}.tray button.go{max-width:640px}}
+@media (max-width:599px){.hero{padding:12px 14px 0}.banner{padding:20px 16px;border-radius:16px}.brand{gap:12px}.mark,.mark img{width:68px}.word{font-size:12px}.hero h1{font-size:30px}.bar-in{padding-left:14px;padding-right:14px}main,footer{padding-left:14px;padding-right:14px}section ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}section .nm{font-size:15px;padding:8px 10px}section .bt{padding:0 10px;flex-wrap:wrap}section .pr{font-size:17px;padding:5px 10px}section li.hi{min-height:220px}section li.hi .nm{font-size:17px;padding:0 10px}section h2{font-size:28px}.cta{padding:12px 20px}.call a{flex:1;text-align:center}}
+@media (pointer:coarse){.qty button{width:40px;height:40px}.add{min-height:40px}.chip{min-height:62px}}
+section .qty{flex:1 1 100%;justify-content:space-between;gap:0;background:var(--goldbg);border-radius:99px;padding:3px}section .qty button{width:40px;height:40px;border:0;background:var(--gold);color:var(--bg);font-size:24px;font-weight:700;display:grid;place-items:center;padding:0;transition:transform .12s}section .qty button:active{transform:scale(.9)}section .qty b{font-size:18px;min-width:30px;text-align:center}section li.hi .qty{background:rgba(20,21,23,.72);border:1px solid rgba(232,182,49,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}section li.hi .qty button{background:#e8b631;color:#141517;border:0}section li.hi .qty b{color:#fff}
+section li{scroll-margin-bottom:100px}section li.hi .bt{margin-top:0}section li.hi{padding-top:0}
+section li.hi .add{background:#e8b631;color:#141517}
+.chip{min-height:0!important;min-width:0;border-radius:99px;padding:10px 18px;font-size:14px;font-weight:500}.chip[aria-current="true"]{font-weight:700}
+@media (max-width:599px){section .add{flex:none}section .pr{padding:5px 11px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="banner"><div class="brand"><div class="mark"><img src="photos1/5fcfb14a14.png" alt="Netsuh Kitchen logo" width="84" height="70"><span class="word">KITCHEN</span></div><div><h1>Netsuh Kitchen Restaurant</h1><p class="tag">Good Food · Good Mood</p></div></div>
+  <p>Ethiopian classics, pizza, grill, wraps and fresh drinks, made to order. Tap + on what you like, then show your order to the waiter.</p>
+  <span class="price-note">All prices in Birr (ETB)</span>
+</div></header>
+<div class="bar"><div class="bar-in">
+  <input class="search" id="q" type="search" placeholder="Search the menu, e.g. tibs, latte, pizza" aria-label="Search the menu">
+  <nav class="chips" id="chips" aria-label="Menu categories"></nav>
+</div></div>
+<main id="menu"></main>
+<footer>Prices may change. Ask your waiter about fasting (vegan) options and allergens.</footer>
+<div class="tray" id="tray" hidden><button class="go" id="open"><span id="cnt"></span><span id="sum"></span></button></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Your order"><div class="panel">
+  <h2>Your order</h2>
+  <p class="hint">Show this screen to your waiter to place the order.</p>
+  <ul id="lines"></ul>
+  <div class="tot"><span>Total</span><span id="tot"></span></div>
+  <div class="row2"><button id="clear">Clear order</button><button class="fill" id="close">Back to menu</button></div>
+</div></div>
+<script>
+const D=[
+["Food","🍳","Breakfast","Dulet|500;Asa Dullet|500;Fasting Firfir|350;Normal Bulla|350;Special Bula Be Kitfo|700;Normal Full|340;Special Full|400;Omelet|380;Special Omelet|420;Scrambled Egg|350;Tibs Firfir|550;Quanta Firfir|600;Tuna Firfir|650;Normal Chechebsa|350;Special Chechebsa|450"],
+["Food","🥘","Traditional food","Kitfo|1450;Gomen Kitfo|590;Chikina Tibs|700;Ye Beg Tibs|700;Doro Tibs|750;Gomen Besega|700;Kekel Wot|650;Doro Wot|950;Bozena Shiro|480;Combo|1700;Beyaynet|450;Tegamino|400;Shiro with Salad|350;Fish & Chicken Combo|1400"],
+["Food","🌱","Fasting","Beyaynet|450;Fasting Firfir|350;Shiro with Salad|350;Asa Gulash|650"],
+["Food","🍕","Special pizza","Netsuh Kitchen Special Pizza|1100;Four Seasons Pizza|1000;Chicken Pizza|900;American Pizza|950;Tuna Pizza|850;Vegetable Pizza|650;Margarita Pizza|800"],
+["Food","🥩","Sizzling grill & steaks","Grilled Chicken Breast|950;Chicken Tapikanik|1050;Roasted Chicken Leg|1100;Steak Ala Bismarck|1050;Grill Pepper Steak|980"],
+["Food","🍝","Pasta variety","Pasta Carbonara|650;Pasta Arrabbiata|350;Spaghetti with Vegetables|400;Spaghetti with Sauce|380;Spaghetti with Chicken|600"],
+["Food","🥗","Vegetables & soups","Chicken Cream Soup|350;Tomato Soup|250;Vegetable Soup|250;Mixed Salad|380;Netsuh Kitchen Salad|800"],
+["Food","🌯","Wraps & sandwiches","Beef Wrap|800;Chicken Wrap|800;Vegetable Wrap|550;Tuna Wrap|800;Netsuh Kitchen Club Sandwich|900;Cheese Subway Sandwich|850;Chicken Subway Sandwich|880;Fish Sandwich|600;Vegan Avocado Sandwich|600;Tuna Melt Sandwich|800"],
+["Food","🍔","Burger","Netsuh Kitchen Special Burger|900;Plain Burger|650;Cheese Burger|800;Mixed Shish Kebab|950"],
+["Drinks","☕","Hot drinks","Macchiato|130;Double Macchiato|225;Caramel Macchiato|160;Fasting Macchiato|160;Mocha Macchiato|180;Honey Latte|170;Hot Milk|150;Tea with Milk|150;Coffee Latte|180;Cappuccino|180;Hot Chocolate|180;Coffee Kerbat|90;Special Tea|150;Peanut Tea|150;Lemon Tea|80;Ginger Tea|80;Tea|60;Tea with Coffee|90;Coffee|90;Espresso|90"],
+["Drinks","🧊","Cold drinks","Iced Mocha|200;Iced Caramel Latte|200;Iced Latte|180;Iced Coffee|130;Iced Tea|90"],
+["Drinks","🥤","Sodas & water","Soft Drink|100;Ambo|100;Big Water|100;1 Liter Water|80;Small Water|65"],
+["Drinks","🍹","Juice","Avocado Juice|270;Mango Juice|260;Papaya Juice|270;Pineapple Juice|290;Strawberry Juice|300;Watermelon Juice|220;Mixed Juice|300"],
+["Drinks","🍃","Mojito & lemonade","Strawberry Mojito|300;Mango Mojito|280;Pineapple Mojito|290;Blue Ocean|280;Cucumber Mint Lemonade|250;Green Tea Lemonade|250;Hibiscus Lemonade|250;Mango Basil Lemonade|300"],
+["Drinks","🍓","Smoothie","NMS Smoothie|400;Mixed Smoothie|360;Chocolate Banana Smoothie|390;Mango Smoothie|380;Strawberry Smoothie|390"]
+].map(([g,e,t,s],i)=>({g,e,t,id:"c"+i,items:s.split(";").map((x,j)=>{const[n,p]=x.split("|");return{id:i+"-"+j,n,p:+p}})}));
+const FF="photos2/a7a0fce04e.jpg";
+const BY="photos1/07ed4a3597.jpg";
+const SH="photos1/5d9fb910d3.jpg";
+const IMG={"4-1":"photos1/228a3d82cf.jpg","1-13":"photos1/7958fcd55d.jpg","1-9":"photos2/da6d854f55.jpg","11-3":"photos2/d6dcd2c786.jpg","11-2":"photos2/ab6f1b8d97.jpg","11-4":"photos2/fe60131e1f.jpg","0-6":"photos2/7c4c54cacf.jpg","6-1":"photos1/3d851eb263.jpg","6-0":"photos1/02fb7496fe.jpg","6-2":"photos1/1912c7be82.jpg","6-3":"photos1/1969e152c1.jpg","7-0":"photos1/45f78ea78f.jpg","7-1":"photos2/daa4e4f00d.jpg","7-2":"photos1/0d6efcfde1.jpg","7-3":"photos2/ae5331069f.jpg","7-5":"photos2/fb9465caa9.jpg","7-6":"photos1/1925dd9f0f.jpg","7-7":"photos2/eae5406682.jpg","7-8":"photos1/1c8cac43b4.jpg","7-9":"photos2/b49a224de6.jpg","8-0":"photos2/d11578929c.jpg","8-3":"photos1/3724bdecbb.jpg","8-2":"photos1/0938e355d8.jpg","8-1":"photos2/f6576e09e3.jpg","9-0":"photos2/d2973cd4a4.jpg","9-1":"photos1/721a13c23a.jpg","9-2":"photos2/d5a0024aeb.jpg","9-3":"photos2/f8acc65fdc.jpg","9-4":"photos1/3b87c7df77.jpg","9-5":"photos1/0b13e1b33e.jpg","5-4":"photos1/16f3396a4f.jpg","5-3":"photos1/1ae50b7ac3.jpg","5-2":"photos1/10cd64b2d3.jpg","5-1":"photos2/8c55547230.jpg","5-0":"photos2/d23dc35f81.jpg","4-4":"photos1/2efd90bfcb.jpg","9-9":"photos1/4bbcacd821.jpg","9-8":"photos1/02bcd36695.jpg","9-6":"photos1/6349faa841.jpg","9-7":"photos1/1156837a1d.jpg","9-10":"photos1/4fd7c18134.jpg","9-12":"photos1/6b658a7b2d.jpg","9-13":"photos2/bf73b951ea.jpg","9-14":"photos2/c5280af198.jpg","9-15":"photos2/95df90fd0c.jpg","9-16":"photos2/f9e88ce9bc.jpg","9-17":"photos1/74fb18f50b.jpg","9-18":"photos1/6510188af7.jpg","9-19":"photos1/2d62c8e02a.jpg","10-0":"photos1/495792341e.jpg","10-1":"photos2/a765b9311a.jpg","10-2":"photos1/3b8e161e22.jpg","10-3":"photos2/e8478ec14b.jpg","10-4":"photos2/7dedaf47fd.jpg","11-0":"photos1/2d864b2931.jpg","11-1":"photos1/36bf7e9d05.jpg","12-5":"photos2/a44f457211.jpg","12-4":"photos1/3511a2151e.jpg","12-3":"photos1/6d68acaa44.jpg","12-2":"photos2/86767606ad.jpg","12-1":"photos1/34dd99fdad.jpg","12-0":"photos1/63aa42dc99.jpg","13-2":"photos1/1a57d1ed6e.jpg","13-1":"photos2/8f6b342403.jpg","13-0":"photos2/7e3d446ed5.jpg","13-4":"photos2/b8b09dd34e.jpg","13-5":"photos1/48f83b8c0d.jpg","13-6":"photos2/ef2635364d.jpg","4-3":"photos2/834865f04e.jpg","13-7":"photos1/29446035fe.jpg","14-1":"photos1/69e329c34e.jpg","14-2":"photos2/9600471594.jpg","14-3":"photos1/2eef73cec4.jpg","14-4":"photos1/579b1f9d8f.jpg","4-2":"photos2/d333f21399.jpg","4-0":"photos2/b56aaff5a0.jpg","3-6":"photos1/73dc340af6.jpg","3-5":"photos2/bc2554caa4.jpg","3-4":"photos2/a27f2c7a2b.jpg","3-2":"photos2/c0e2e12954.jpg","3-3":"photos1/6f7b892875.jpg","2-3":"photos2/8f154c0495.jpg","1-12":SH,"2-2":SH,"1-11":"photos2/b14e7a7e99.jpg","1-10":BY,"2-0":BY,"1-8":"photos1/0938041d3a.jpg","1-7":"photos1/15909aa9f3.jpg","1-6":"photos1/6fdec98f6e.jpg","1-5":"photos1/1dfed5195b.jpg","1-4":"photos2/e458c235b1.jpg","1-3":"photos2/ce11e348ab.jpg","1-2":"photos2/bd6eeedf92.jpg","1-1":"photos1/5da74c38c9.jpg","1-0":"photos2/9f87dee8c8.jpg","0-14":"photos1/7000da2321.jpg","0-13":"photos2/c615f94966.jpg","0-12":"photos2/ada5d1a39b.jpg","0-9":"photos2/d077547d28.jpg","0-8":"photos2/fe9bb679a9.jpg","0-11":"photos2/8bb6278615.jpg","0-10":"photos2/ed2025852f.jpg","0-7":"photos2/ac3f0ccbb0.jpg","0-4":"photos1/107f478fe0.jpg","0-3":"photos2/8667d50a90.jpg","0-2":FF,"2-1":FF,"0-1":"photos2/fd9999678f.jpg","0-0":"photos2/8b16b4ade8.jpg"};
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString("en-US");
+const cart={};let q="";
+function render(){
+  const m=$("#menu");let h="",last="",any=false;
+  D.forEach(c=>{
+    const it=c.items.filter(i=>i.n.toLowerCase().includes(q)||c.t.toLowerCase().includes(q));
+    if(!it.length)return;any=true;
+    if(c.g!==last){h+=`<div class="grp">${c.g==="Food"?"Food":"Drinks"}</div>`;last=c.g}
+    h+=`<section id="${c.id}"><h2>${c.t}</h2><ul>`+it.map(i=>`<li${IMG[i.id]?' class="hi"':''}>${IMG[i.id]?`<div class="ph" aria-hidden="true"><img src="${IMG[i.id]}" alt="" loading="lazy" decoding="async"></div>`:""}<div class="nm">${i.n}</div><div class="bt"><div class="pr">${fmt(i.p)} <small>ETB</small></div>${ctrl(i)}</div></li>`).join("")+`</ul></section>`;
+  });
+  m.innerHTML=any?h:`<p class="empty">Nothing matches “${q.replace(/</g,"")}”. Try another word.</p>`;
+}
+function ctrl(i){const n=cart[i.id]||0;return n?`<div class="qty"><button data-d="-1" data-id="${i.id}" aria-label="Remove one ${i.n}">−</button><b>${n}</b><button data-d="1" data-id="${i.id}" aria-label="Add one ${i.n}">+</button></div>`:`<button class="add" data-d="1" data-id="${i.id}" aria-label="Add ${i.n}">+</button>`}
+const all=D.flatMap(c=>c.items),byId=Object.fromEntries(all.map(i=>[i.id,i]));
+function change(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];render();observe();tray();lines();if(!$("#sheet").classList.contains("open")){const b=document.querySelector(`#menu [data-id="${id}"]`);const li=b&&b.closest("li");if(li)li.scrollIntoView({block:"nearest"})}}
+function tray(){
+  const ids=Object.keys(cart),n=ids.reduce((a,k)=>a+cart[k],0),t=ids.reduce((a,k)=>a+cart[k]*byId[k].p,0);
+  $("#tray").hidden=!n;$("#cnt").textContent=`View order (${n} ${n===1?"item":"items"})`;$("#sum").textContent=fmt(t)+" ETB";$("#tot").textContent=fmt(t)+" ETB";
+  if(!n)$("#sheet").classList.remove("open");
+}
+function lines(){$("#lines").innerHTML=Object.keys(cart).map(k=>{const i=byId[k];return`<li><div class="nm">${i.n}<br><small style="color:var(--mute)">${fmt(i.p)} ETB each</small></div><div class="qty"><button data-d="-1" data-id="${k}" aria-label="Remove one ${i.n}">−</button><b>${cart[k]}</b><button data-d="1" data-id="${k}" aria-label="Add one ${i.n}">+</button></div></li>`}).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)change(b.dataset.id,+b.dataset.d)});
+$("#open").onclick=()=>{lines();$("#sheet").classList.add("open")};
+$("#close").onclick=()=>$("#sheet").classList.remove("open");
+$("#sheet").onclick=e=>{if(e.target.id==="sheet")$("#sheet").classList.remove("open")};
+$("#clear").onclick=()=>{for(const k in cart)delete cart[k];render();tray();lines()};
+$("#q").oninput=e=>{q=e.target.value.trim().toLowerCase();render();buildChips()};
+function buildChips(){
+  $("#chips").innerHTML=D.filter(c=>document.getElementById(c.id)).map(c=>`<button class="chip" data-t="${c.id}">${c.t}</button>`).join("");
+  observe();
+}
+let lockUntil=0;
+addEventListener("scroll",()=>{if(Date.now()>lockUntil&&innerHeight+scrollY>=document.documentElement.scrollHeight-4){const cs=document.querySelectorAll(".chip"),l=cs[cs.length-1];if(l&&!l.hasAttribute("aria-current")){cs.forEach(c=>c.removeAttribute("aria-current"));l.setAttribute("aria-current","true");centerChip(l)}}},{passive:true});
+function centerChip(c){const box=$("#chips"),r=c.getBoundingClientRect(),br=box.getBoundingClientRect();box.scrollTo({left:box.scrollLeft+(r.left-br.left)-(box.clientWidth-r.width)/2,behavior:"auto"})}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const el=document.getElementById(b.dataset.t);lockUntil=Date.now()+1300;const far=Math.abs(el.getBoundingClientRect().top)>1800;
+document.querySelectorAll(".chip").forEach(c=>c.removeAttribute("aria-current"));b.setAttribute("aria-current","true");centerChip(b);
+el.scrollIntoView({behavior:far||matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+let io;function observe(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&Date.now()>lockUntil){document.querySelectorAll(".chip").forEach(c=>c.removeAttribute("aria-current"));const c=document.querySelector(`.chip[data-t="${en.target.id}"]`);if(c){c.setAttribute("aria-current","true");centerChip(c)}}}),{rootMargin:"-120px 0px -70% 0px"});
+  document.querySelectorAll("section").forEach(s=>io.observe(s));
+}
+render();buildChips();tray();
+</script>
+</body>
+</html>
